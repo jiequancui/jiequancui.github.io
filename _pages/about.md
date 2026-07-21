@@ -66,7 +66,7 @@ Full Publications \[[Google Scholar](https://scholar.google.com/citations?user=K
 * [Visual Token Compression Enhances Robustness of MLLMs]()                  
   Shishen Gu, **Jiequan Cui &dagger;**, Wenbo Hu, Zenglin Shi, Zhenzhen Hu, Richang Hong.           
   The 34th ACM International Conference on Multimedia (ACMMM), 2026.              
-  [paper]()               
+  [paper]() [code](https://github.com/Eurek001/OOD-VTP)               
 
 * [LoRA of Change: Learning to Generate LoRA for the Editing Instruction from A Single Before-After Image Pair](https://arxiv.org/pdf/2411.19156?)               
   Xue Song, **Jiequan Cui**, Hanwang Zhang, Jiaxin Shi, Jingjing Chen, Chi Zhang, Yu-Gang Jiang       
