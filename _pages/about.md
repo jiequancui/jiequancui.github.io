@@ -31,7 +31,7 @@ Selected Publications \[[Google Scholar](https://scholar.google.com/citations?us
 
 * [Knowledge Distillation As Conditional Generation](https://arxiv.org/pdf/2507.14503)      
   **Jiequan Cui**, Beier Zhu, Qingshan Xu, Pengguang Chen, Bei Yu, Hanwang Zhang, Richang Hong     
-  The Fifteenth International Conference on Learning Representations (ICLR), 2027.    
+  The Fifteenth International Conference on Learning Representations (ICLR), 2027.      
   [paper](https://arxiv.org/pdf/2507.14503) [code](https://github.com/jiequancui/Generative-Distribution-Distillation)     
 
 * [Generalized Kullback-Leibler Divergence Loss](https://arxiv.org/pdf/2503.08038)       
@@ -69,15 +69,15 @@ Full Publications \[[Google Scholar](https://scholar.google.com/citations?user=K
 ======
 \* represents equal contributions  &dagger; represents corresponding author
 
-* [Knowledge Distillation As Conditional Generation](https://arxiv.org/pdf/2507.14503) \\
-  **Jiequan Cui**, Beier Zhu, Qingshan Xu, Pengguang Chen, Bei Yu, Hanwang Zhang, Richang Hong \\
-  The Fifteenth International Conference on Learning Representations (ICLR), 2027.
-  [paper](https://arxiv.org/pdf/2507.14503) [code](https://github.com/jiequancui/Generative-Distribution-Distillation)
+* [Knowledge Distillation As Conditional Generation](https://arxiv.org/pdf/2507.14503)         
+  **Jiequan Cui**, Beier Zhu, Qingshan Xu, Pengguang Chen, Bei Yu, Hanwang Zhang, Richang Hong      
+  The Fifteenth International Conference on Learning Representations (ICLR), 2027.                   
+  [paper](https://arxiv.org/pdf/2507.14503) [code](https://github.com/jiequancui/Generative-Distribution-Distillation)                
 
-* [Beyond Attention and Similarity: Performance-Grounded Visual Token Pruning]() \\
-  Shishen Gu, Ruobei Zhang, Boen Wang, **Jiequan Cui &dagger;** Qingshan Xu, Beier Zhu, Richang Hong. \\
-  The Fifteenth International Conference on Learning Representations (ICLR), 2027. 
-  [paper]() [code]()
+* [Beyond Attention and Similarity: Performance-Grounded Visual Token Pruning]()                   
+  Shishen Gu, Ruobei Zhang, Boen Wang, **Jiequan Cui &dagger;** Qingshan Xu, Beier Zhu, Richang Hong.                
+  The Fifteenth International Conference on Learning Representations (ICLR), 2027.                    
+  [paper]() [code]()                  
 
 * [Visual Token Compression Enhances Robustness of MLLMs]()                  
   Shishen Gu, **Jiequan Cui &dagger;**, Wenbo Hu, Zenglin Shi, Zhenzhen Hu, Richang Hong.           
